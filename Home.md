@@ -1,1 +1,1 @@
-Welcome to the IBView wiki!
+- [[Instructions|Instructions]]
