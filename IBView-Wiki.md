@@ -1,1 +1,0 @@
-- [[IBView Instructions|IBView Instructions]]
